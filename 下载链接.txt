@@ -1,0 +1,12 @@
+
+下载链接:
+https://github.com/JiangYi-520/MiaoYu_app/releases/download/%E5%96%B5%E8%AF%AD/APP.zip
+
+
+1.后端文件和数据库请联系江忆qq385995201
+2.前端文件为iapp的v3编写的，现在服务器已经不可使用
+3.使用方法:
+将它导入自己的iapp，点击编译即可
+
+
+保留版权—— @江忆 ————
